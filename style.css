@@ -95,3 +95,7 @@ nav{gap:clamp(12px,2.4vw,22px)}
 #lb::backdrop{background:rgba(0,0,0,.86)}
 #lb img{display:block;max-width:94vw;max-height:80vh;object-fit:contain;border-radius:4px;margin:0 auto}
 #lb p{margin:14px 0 0;text-align:center;font-size:.85rem;letter-spacing:.08em;color:var(--soft)}
+
+/* 写真を切らずに、全体を見せるカード（gallery.js で full:true をつけた写真） */
+.card.full{height:auto;top:50%;bottom:auto;translate:0 -50%}
+.card.full img{height:auto}
