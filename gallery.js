@@ -13,7 +13,7 @@
     {src:'images/dance-08.jpg', tag:'優勝',   title:'Hip Hop International',           sub:'アメリカ｜世界大会（予選は世界各地）のロッキングバトルで優勝',             pos:'60% 40%'},
     {src:'images/dance-09.jpg', tag:'優勝',   title:'World Battles',                   sub:'アメリカ｜世界大会のロッキングバトルで優勝',             pos:'50% 40%'},
     {src:'images/dance-10.jpg', tag:'優勝',   title:'Taiwan Battle',                   sub:'台湾｜バトルで優勝',                           pos:'50% 50%'},
-    {src:'images/dance-14.jpg', tag:'所属チーム', title:'1up',                         sub:'アメリカ｜カリフォルニア・ベイエリアのチームに所属', pos:'50% 50%'},
+    {src:'images/dance-14.jpg', tag:'所属チーム', title:'1up',                         sub:'America｜カリフォルニア', pos:'50% 50%'},
     {src:'images/dance-12.jpg', tag:'審査員', title:'Battle Dome Jrs',                 sub:'アメリカ｜バトルの審査員（2020年）',           pos:'50% 55%'},
     {src:'images/dance-13.jpg', tag:'審査員', title:'Crew Love Vol.2',                 sub:'アメリカ｜2対2フリースタイルバトルの審査員',   pos:'35% 60%'},
     {src:'images/dance-11.jpg', tag:'プロデュース', title:'Taiwan Team',               sub:'台湾｜共同プロデュース。台湾代表として世界大会へ', pos:'45% 50%'}
